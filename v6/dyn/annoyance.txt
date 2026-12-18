@@ -1,12 +1,12 @@
 [Adblock Plus 2.0]
-! Checksum: KlE+zJXqDIz8inwMGfgPWQ
+! Checksum: Pi1ELFpcK8dAv+pTcjGLHA
 ! Expires: 2 days (update frequency)
 ! Homepage: https://raw.githubusercontent.com/tekintian/adt-rules/refs/heads/master/v6/dyn/annoyance.txt
 ! Last modified: 19 Oct 2026 04:43 UTC
 ! Rules: 7491
 ! Source: rules_merged.txt
 ! Title: Annoyance rules
-! Version: 2026-11-03T09:14:50
+! Version: 2026-12-18T18:23:45
 
 ###modal[doskip][prclck]
 ###modalgg
@@ -162,4 +162,4 @@ theuser.cloud##script[href*="ajew5v2208263hw.cfd"]
 theuser.cloud#+js(prevent-window-open, /53rwpl220826pb\.cfd/)
 theuser.cloud#+js(abort-on-property-write, openPopUP)
 
-
+filecr.com###modal

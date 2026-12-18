@@ -1,10 +1,10 @@
 [Adblock Plus 2.0]
-! Checksum: gRlz3bIwr/HtPnftxIPZgg
+! Checksum: ENaoFLKT7TyoRSImJByfHQ
 ! Expires: 2 days (update frequency)
 ! Homepage: https://raw.githubusercontent.com/tekintian/adt-rules/refs/heads/master/v6/dyn/scriptlet.txt
 ! Last modified: 18 Oct 2026 14:24 UTC
 ! Title: scriptlet ads block rules
-! Version: 2026-11-02T23:16:32
+! Version: 2026-12-18T18:23:45
 
 #%#//scriptlet('set-constant', 'ms.auth.initialize', 'undefined')
 #%#//scriptlet('set-constant', 'navigator.getBattery', 'noopPromiseResolve')
@@ -10993,3 +10993,13 @@ ynet.co.il#@%#//scriptlet('ubo-aopw.js', 'upManager')
 zive.cz#@%#//scriptlet('ubo-acis.js', 'String.fromCharCode')
 zive.cz#@%#//scriptlet('ubo-acis.js', 'window.addEventListener', ':visible')
 zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
+
+
+! ===== Scriptlet 规则 =====
+#+js(prevent-window-open, /interlinecustomroofingllc\.com/)
+#+js(abort-on-property-write, openPopUP)
+en.ytsrs.bz#+js(prevent-window-open, /interlinecustomroofingllc\.com/)
+en.ytsrs.bz#+js(abort-on-property-write, openPopUP)
+#+js(prevent-window-open, /econventa\.com/)
+#+js(abort-on-property-read, adsLoader)
+#+js(abort-on-property-write, openPopUP)

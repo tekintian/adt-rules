@@ -10,3 +10,17 @@
 ||ntwkbc42.com^
 
 
+||interlinecustomroofingllc.com^$third-party
+||s10.histats.com^$script,third-party
+||static.cloudflareinsights.com^$script,third-party
+||tagivi.com^$third-party
+
+||soycdn.lol^$script,third-party
+||createlouisville.org^$script,third-party
+
+theuser.cloud##script[href*="ajew5v2208263hw.cfd"]
+theuser.cloud#+js(prevent-window-open, /53rwpl220826pb\.cfd/)
+theuser.cloud#+js(abort-on-property-write, openPopUP)
+
+||ajew5v2208263hw.cfd^$script,third-party
+||mycatshows.cfd^$xmlhttprequest,third-party

@@ -1,21 +1,18 @@
 [Adblock Plus 2.0]
-! Checksum: v0tmBOFdnFuxgRKc5E7+/A
+! Checksum: 8Hpi2y9NsWxoOP3SzGicZw
 ! Expires: 2 days (update frequency)
 ! Homepage: https://raw.githubusercontent.com/tekintian/adt-rules/refs/heads/master/v6/dyn/base.txt
 ! Last modified: 19 Oct 2026 04:43 UTC
 ! Rules: 21128
 ! Source: rules_merged.txt
 ! Title: 基础广告过滤规则
-! Version: 2026-11-02T11:13:48
+! Version: 2026-12-18T18:23:45
 @@||10010.com^$generichide
 @@||10086.cn^$generichide
 @@||189.cn^$generichide
 @@||ad.12306.cn^$elemhide,subdocument,domain=95306.cn
 ! ── global common rules ──
 ##[class|="ad" i]
-##[class~="ad" i]
-##[class$="-ad" i]
-##[class$="_ad" i]
 ##[class*="_ad_" i]
 ##[class*="-ad-" i]
 ##[class*="_ad-" i]
@@ -39,8 +36,6 @@
 ##[class*="-ad5" i]
 ##[class$="Ad"]
 ##[id|="ad" i]
-##[id~="ad" i]
-##[id$="-ad" i]
 ##[id$="_ad" i]
 ##[id*="_ad_" i]
 ##[id*="-ad-" i]
@@ -303,7 +298,6 @@
 ##[class*="adcolumn" i]
 ##[id*="outbrain" i]
 ##[id*="adsright" i]
-##[class*="adthrive" i]
 ##[class*="zergnet" i]
 ##[class*="indexad" i]
 ##[class*="innerad" i]
